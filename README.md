@@ -38,12 +38,30 @@ Goal- To create impactful, scalable solutions.
 ---
 
 ## Featured Projects
-- [**Comskills**](https://www.comskills.site/); Comskill is a web app for anyone who wants to speak with more clarity and confidence. You record yourself in the browser, and Comskill measures how you delivered it: your pace, your filler words, your pauses and how steady you were. It also gives you a transcript and plain-language coaching on what went well and what to work on.
-- [**Pulse Square**](https://github.com/KelvinKipchumba67/PulseSquare); PulseSquare is a MERN-based platform that helps users find reliable local services  
-- [**Prep**](https://studdyprep.vercel.app/); Prep is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use.
-- [**Task Manager web app**](https://task-quest-task-manager.vercel.app/); A modern, responsive web application for task management with Firebase authentication and real-time data visualization.
-- [**Book club web app**](https://nouvel-brc.vercel.app/); A modern, responsive web application for a book reading club built with react and firebase for authentication
-- [**Sales Revenue Regression**](https://github.com/KelvinKipchumba67/SalesRevenueRegression); A machine learning workflow to predict sales revenue based on various marketing and sales features. It covers data generation, exploratory data analysis (EDA), model training, evaluation, hyperparameter tuning, and model persistence.
+**[Comskills](https://www.comskills.site/)** – [Live](https://www.comskills.site/) | [GitHub Repository](https://github.com/KelvinKipchumba67/comskills.git)
+
+Comskills is a web app for anyone who wants to speak with more clarity and confidence. You record yourself in the browser, and Comskills measures how you delivered it: your pace, filler words, pauses, and how steady you were. It also gives you a transcript and plain-language coaching on what went well and what to work on.
+
+**[Prep](https://studdyprep.vercel.app/)** – [Live](https://studdyprep.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/StudyPrep.git)
+
+PrepWise Lite is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use and can also generate flashcards to help in studying
+
+**[Task Manager Web App](https://task-quest-task-manager.vercel.app/)** – [Live](https://task-quest-task-manager.vercel.app/) | [GitHub Repository](ADD_TASK_MANAGER_REPO_LINK)
+  
+A modern, responsive web application for task management with Firebase authentication and real-time data visualization.
+
+**[Book Club Web App](https://nouvel-brc.vercel.app/)** – [Live](https://nouvel-brc.vercel.app/) | [GitHub Repository](ADD_BOOK_CLUB_REPO_LINK)
+  
+A small, multi-page React application for a reading community / book-club style site. Built with Vite for a fast development experience and React Router for client-side navigation.
+
+**[PulseSquare](https://pulse-square-6gsq.vercel.app/)** – [Live](https://pulse-square-6gsq.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/PulseSquare)
+
+PulseSquare is a MERN-based platform that helps users find reliable local services when traveling or moving to new places. It centralizes scattered information so users can easily search, compare, and review local businesses especially those that are not listed online.
+
+**[Sales Revenue Regression](https://github.com/KelvinKipchumba67/SalesRevenueRegression)** – [GitHub Repository](https://github.com/KelvinKipchumba67/SalesRevenueRegression)
+  
+A machine learning workflow to predict sales revenue based on various marketing and sales features. It covers data generation, exploratory data analysis (EDA), model training, evaluation, hyperparameter tuning, and model persistence.
+
 ---
 
 ## Currently Learning
