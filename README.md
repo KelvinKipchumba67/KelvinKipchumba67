@@ -46,11 +46,11 @@ Comskills is a web app for anyone who wants to speak with more clarity and confi
 
 PrepWise Lite is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use and can also generate flashcards to help in studying
 
-**[Task Manager Web App](https://task-quest-task-manager.vercel.app/)** – [Live](https://task-quest-task-manager.vercel.app/) | [GitHub Repository](ADD_TASK_MANAGER_REPO_LINK)
+**[Task Manager Web App](https://task-quest-task-manager.vercel.app/)** – [Live](https://task-quest-task-manager.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/Task-Quest-task-manager-.git)
   
 A modern, responsive web application for task management with Firebase authentication and real-time data visualization.
 
-**[Book Club Web App](https://nouvel-brc.vercel.app/)** – [Live](https://nouvel-brc.vercel.app/) | [GitHub Repository](ADD_BOOK_CLUB_REPO_LINK)
+**[Book Club Web App](https://nouvel-brc.vercel.app/)** – [Live](https://nouvel-brc.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/NouvelBRc.git)
   
 A small, multi-page React application for a reading community / book-club style site. Built with Vite for a fast development experience and React Router for client-side navigation.
 
