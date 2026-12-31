@@ -44,7 +44,7 @@ Comskills is a web app for anyone who wants to speak with more clarity and confi
 
 **[StuddyPrep](https://studdyprep.vercel.app/)** – [Live](https://studdyprep.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/StudyPrep.git)
 
-PrepWise Lite is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use and can also generate flashcards to help in studying
+StuddyPrep is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use and can also generate flashcards to help in studying
 
 **[Task Manager Web App](https://task-quest-task-manager.vercel.app/)** – [Live](https://task-quest-task-manager.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/Task-Quest-task-manager-.git)
   
