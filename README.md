@@ -42,7 +42,7 @@ Goal- To create impactful, scalable solutions.
 
 Comskills is a web app for anyone who wants to speak with more clarity and confidence. You record yourself in the browser, and Comskills measures how you delivered it: your pace, filler words, pauses, and how steady you were. It also gives you a transcript and plain-language coaching on what went well and what to work on.
 
-**[Prep](https://studdyprep.vercel.app/)** – [Live](https://studdyprep.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/StudyPrep.git)
+**[StuddyPrep](https://studdyprep.vercel.app/)** – [Live](https://studdyprep.vercel.app/) | [GitHub Repository](https://github.com/KelvinKipchumba67/StudyPrep.git)
 
 PrepWise Lite is a simple AI-powered study planner where students enter a subject, topics, and exam date. The app generates a personalized study schedule and stores it for later use and can also generate flashcards to help in studying
 
